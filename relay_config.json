@@ -1,13 +1,13 @@
 {
   "version": 1,
   "ttl_seconds": 900,
-  "timeout_ms": 5000,
+  "timeout_ms": 4500,
   "triggers": [456, 479, 400],
   "endpoints": [
     {
       "type": "socks",
-      "host": "193.25.215.182",
-      "port": 22222,
+      "host": "69.55.49.177",
+      "port": 38182,
       "enabled": true
     },
     {
@@ -32,12 +32,6 @@
       "type": "http",
       "host": "45.155.226.177",
       "port": 3128,
-      "enabled": true
-    },
-    {
-      "type": "socks",
-      "host": "69.55.49.177",
-      "port": 38182,
       "enabled": true
     },
     {

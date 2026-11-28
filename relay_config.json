@@ -17,12 +17,6 @@
       "enabled": true
     },
     {
-      "type": "socks",
-      "host": "157.90.113.23",
-      "port": 9052,
-      "enabled": true
-    },
-    {
       "type": "http",
       "host": "185.191.239.248",
       "port": 3128,

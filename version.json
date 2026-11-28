@@ -1,22 +1,30 @@
 {
-  "latestVersionCode": 1002,
-  "latestVersionName": "0.1.2",
-  "minSupportedVersionCode": 1002,
+  "latestVersionCode": 1003,
+  "latestVersionName": "0.3",
+  "minSupportedVersionCode": 1003,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.1.2/IQ.Vodu_0.1.2_signed.apk",
-  "apkSha256": "1769da21f0a00f869b29df1cb6439b550e173a7945242ae593b17a7c6e2282cb",
-  "apkSizeBytes": 60245557,
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3_signed.apk",
+  "apkMirrors": [
+    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3/IQ.Vodu_0.3_signed.apk"
+  ],
+  "apkSha256": "e886ac9a5cfe8d06e80805f983f9e2dde98ba358af86dde588d51cca0d9e0a8b",
+  "apkSizeBytes": 60126700,
   "telegramUrl": "https://t.me/Ti62k",
   "changelog_ar": [
-    "إضافة الوضع النهاري العصري بتصميم زجاجي شفاف (Frosted Glass Light Mode) متكامل مع كافة الشاشات",
-    "إضافة مبدّل المظهر داخل الإعدادات بثلاثة خيارات: تلقائي (الافتراضي حسب وضع الجهاز)، الوضع النهاري، والوضع الليلي",
-    "التبديل الفوري والسلس بين الأوضاع دون إعادة تشغيل التطبيق أو انقطاع البث المباشر",
-    "تحسين تباين الألوان ووضوح التركيز للتنقل باللمس وبريموت التلفاز (D-Pad)"
+    "شعار افتراضي جديد وعصري للتطبيق يدعم الوضع النهاري والوضع الليلي تلقائياً للقنوات والأفلام والمسلسلات",
+    "تشغيل صامت وسلس مباشرة نحو البث التلفزيوني بدون شاشة انتظار أو تعتيم عند الفتح",
+    "مؤشر تحميل دائري أزرق متوهج في منتصف شاشة الفيديو بدلاً من أيقونة الصاروخ القديمة",
+    "تحسين واجهة الإعدادات (مفاتيح تبديل عصرية، إخفاء قسم بيانات السيرفر، وإزالة الشريط السفلي لمساحة عرض أكبر)",
+    "تحسين وضوح وتباين شاشة تفاصيل الأفلام والمسلسلات وقسم قد يعجبك أيضاً في الوضع النهاري والليلي",
+    "تنظيف شامل لأذونات التطبيق وتعزيز الخصوصية مع حفظ التسجيلات داخل مساحة التطبيق الخاصة"
   ],
   "changelog_en": [
-    "New frosted-glass Light Mode across all screens, dialogs, Sports, Search, Settings, and Update UI",
-    "New 3-mode Appearance selector in Settings: Auto (System Default), Light Mode, and Dark Mode",
-    "Seamless live theme switching without activity recreation or interrupting video playback",
-    "Improved Touch and TV Remote (D-Pad) focus contrast and visual polish"
+    "New modern TV placeholder logos dynamically adapting to Light and Dark appearance modes",
+    "Silent cold startup directly into Live TV without dimmed wait overlays or blocking splash popups",
+    "Centered glowing sky-blue video buffering indicator replacing the legacy rocket icon",
+    "Refined Settings & layout: modern textless switches, hidden Server Info section, and removed bottom status bar for more viewing space",
+    "Improved Movie/Series details contrast and readable recommendations across Light and Dark modes",
+    "Major privacy & permissions cleanup removing unnecessary permissions and using app-private recording storage"
   ]
 }

@@ -1,30 +1,26 @@
 {
-  "latestVersionCode": 1003,
-  "latestVersionName": "0.3",
-  "minSupportedVersionCode": 1003,
+  "latestVersionCode": 1004,
+  "latestVersionName": "0.3.5",
+  "minSupportedVersionCode": 1004,
   "forceUpdate": true,
-  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3_signed.apk",
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.5_signed.apk",
   "apkMirrors": [
-    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3_signed.apk",
-    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3/IQ.Vodu_0.3_signed.apk"
+    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.5_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.5/IQ.Vodu_0.3.5_signed.apk"
   ],
-  "apkSha256": "e886ac9a5cfe8d06e80805f983f9e2dde98ba358af86dde588d51cca0d9e0a8b",
-  "apkSizeBytes": 60126700,
+  "apkSha256": "cecedcf250b4df49e2adcbe7f7c42065f588cb0178ffe0a7eeaebda8f23ee80d",
+  "apkSizeBytes": 59586028,
   "telegramUrl": "https://t.me/Ti62k",
   "changelog_ar": [
-    "شعار افتراضي جديد وعصري للتطبيق يدعم الوضع النهاري والوضع الليلي تلقائياً للقنوات والأفلام والمسلسلات",
-    "تشغيل صامت وسلس مباشرة نحو البث التلفزيوني بدون شاشة انتظار أو تعتيم عند الفتح",
-    "مؤشر تحميل دائري أزرق متوهج في منتصف شاشة الفيديو بدلاً من أيقونة الصاروخ القديمة",
-    "تحسين واجهة الإعدادات (مفاتيح تبديل عصرية، إخفاء قسم بيانات السيرفر، وإزالة الشريط السفلي لمساحة عرض أكبر)",
-    "تحسين وضوح وتباين شاشة تفاصيل الأفلام والمسلسلات وقسم قد يعجبك أيضاً في الوضع النهاري والليلي",
-    "تنظيف شامل لأذونات التطبيق وتعزيز الخصوصية مع حفظ التسجيلات داخل مساحة التطبيق الخاصة"
+    "إصلاح عرض ملء الشاشة بالكامل بحواف مربعة وخلفية سوداء نقية وإمكانية النقر المباشر على شاشة المعاينة للدخول لملء الشاشة",
+    "إضافة قسم التنزيلات في الإعدادات مع تجميع حلقات المسلسلات ومراقبة سرعة التحميل والتشغيل بدون إنترنت",
+    "تسريع تحميل شعارات القنوات وبوسترات الأفلام والمسلسلات وتخفيف شفافية قائمة القنوات في البث المباشر وإزالة تكرار التطبيق في التطبيقات الحديثة",
+    "تحسينات التحكم بالريموت: زر التبديل السريع للمظهر، حلقة التركيز المضيئة، تنقل مباشر بين القنوات، إعادة الاتصال التلقائي وبحث ذكي موحد"
   ],
   "changelog_en": [
-    "New modern TV placeholder logos dynamically adapting to Light and Dark appearance modes",
-    "Silent cold startup directly into Live TV without dimmed wait overlays or blocking splash popups",
-    "Centered glowing sky-blue video buffering indicator replacing the legacy rocket icon",
-    "Refined Settings & layout: modern textless switches, hidden Server Info section, and removed bottom status bar for more viewing space",
-    "Improved Movie/Series details contrast and readable recommendations across Light and Dark modes",
-    "Major privacy & permissions cleanup removing unnecessary permissions and using app-private recording storage"
+    "True edge-to-edge fullscreen player with 0dp square corners, pure black canvas, and direct tap-to-fullscreen on video previews",
+    "New Settings -> Downloads manager with Movies & grouped Series episodes, live progress/speed, pause/resume, and offline playback",
+    "Major Glide/OkHttp poster & channel logo speedup, translucent Live TV channel drawer, restored storage permissions, and single Recents task",
+    "TV & UX upgrades: quick top-bar theme toggle, glowing D-Pad focus ring, auto-hiding player HUD & CH+/- zapping, silent auto-reconnect, and Arabic/English normalized search"
   ]
 }

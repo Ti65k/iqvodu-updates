@@ -1,26 +1,30 @@
 {
-  "latestVersionCode": 1004,
-  "latestVersionName": "0.3.5",
-  "minSupportedVersionCode": 1004,
+  "latestVersionCode": 1005,
+  "latestVersionName": "0.3.6",
+  "minSupportedVersionCode": 1005,
   "forceUpdate": true,
-  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.5_signed.apk",
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.6_signed.apk",
   "apkMirrors": [
-    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.5_signed.apk",
-    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.5/IQ.Vodu_0.3.5_signed.apk"
+    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.6_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.6/IQ.Vodu_0.3.6_signed.apk"
   ],
-  "apkSha256": "cecedcf250b4df49e2adcbe7f7c42065f588cb0178ffe0a7eeaebda8f23ee80d",
-  "apkSizeBytes": 59586028,
+  "apkSha256": "3c7652c409307fcfae6d01bbc79a70bef038b28275c6c9b7eff4dc03493536cf",
+  "apkSizeBytes": 59622892,
   "telegramUrl": "https://t.me/Ti62k",
   "changelog_ar": [
-    "إصلاح عرض ملء الشاشة بالكامل بحواف مربعة وخلفية سوداء نقية وإمكانية النقر المباشر على شاشة المعاينة للدخول لملء الشاشة",
-    "إضافة قسم التنزيلات في الإعدادات مع تجميع حلقات المسلسلات ومراقبة سرعة التحميل والتشغيل بدون إنترنت",
-    "تسريع تحميل شعارات القنوات وبوسترات الأفلام والمسلسلات وتخفيف شفافية قائمة القنوات في البث المباشر وإزالة تكرار التطبيق في التطبيقات الحديثة",
-    "تحسينات التحكم بالريموت: زر التبديل السريع للمظهر، حلقة التركيز المضيئة، تنقل مباشر بين القنوات، إعادة الاتصال التلقائي وبحث ذكي موحد"
+    "واجهة مشغل جديدة للأفلام والمسلسلات مع أزرار تقديم وتأخير 10 ثوانٍ وشريط تقدم كامل",
+    "تسجيل دخول تلقائي بزر واحد",
+    "نافذة جديدة عند انقطاع الإنترنت مع زر إعادة المحاولة",
+    "ملخص الفيلم أصبح قابلاً للتمرير بدون نافذة منبثقة",
+    "إمكانية تغيير اللغة بين العربية والإنجليزية من الإعدادات",
+    "إصلاح تداخل أقسام الإعدادات"
   ],
   "changelog_en": [
-    "True edge-to-edge fullscreen player with 0dp square corners, pure black canvas, and direct tap-to-fullscreen on video previews",
-    "New Settings -> Downloads manager with Movies & grouped Series episodes, live progress/speed, pause/resume, and offline playback",
-    "Major Glide/OkHttp poster & channel logo speedup, translucent Live TV channel drawer, restored storage permissions, and single Recents task",
-    "TV & UX upgrades: quick top-bar theme toggle, glowing D-Pad focus ring, auto-hiding player HUD & CH+/- zapping, silent auto-reconnect, and Arabic/English normalized search"
+    "Redesigned movie & series player with -10s/+10s controls and full-width progress bar",
+    "One-button automatic sign in",
+    "New offline dialog with Retry",
+    "Scrollable inline synopsis, no popup",
+    "Arabic / English language switcher in Settings",
+    "Fixed overlapping Settings panels"
   ]
 }

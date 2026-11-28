@@ -1,0 +1,22 @@
+{
+  "latestVersionCode": 1002,
+  "latestVersionName": "0.1.2",
+  "minSupportedVersionCode": 1002,
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.1.2/IQ.Vodu_0.1.2_signed.apk",
+  "apkSha256": "1769da21f0a00f869b29df1cb6439b550e173a7945242ae593b17a7c6e2282cb",
+  "apkSizeBytes": 60245557,
+  "telegramUrl": "https://t.me/Ti62k",
+  "changelog_ar": [
+    "إضافة الوضع النهاري العصري بتصميم زجاجي شفاف (Frosted Glass Light Mode) متكامل مع كافة الشاشات",
+    "إضافة مبدّل المظهر داخل الإعدادات بثلاثة خيارات: تلقائي (الافتراضي حسب وضع الجهاز)، الوضع النهاري، والوضع الليلي",
+    "التبديل الفوري والسلس بين الأوضاع دون إعادة تشغيل التطبيق أو انقطاع البث المباشر",
+    "تحسين تباين الألوان ووضوح التركيز للتنقل باللمس وبريموت التلفاز (D-Pad)"
+  ],
+  "changelog_en": [
+    "New frosted-glass Light Mode across all screens, dialogs, Sports, Search, Settings, and Update UI",
+    "New 3-mode Appearance selector in Settings: Auto (System Default), Light Mode, and Dark Mode",
+    "Seamless live theme switching without activity recreation or interrupting video playback",
+    "Improved Touch and TV Remote (D-Pad) focus contrast and visual polish"
+  ]
+}

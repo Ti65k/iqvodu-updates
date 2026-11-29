@@ -1,30 +1,26 @@
 {
-  "latestVersionCode": 1005,
-  "latestVersionName": "0.3.6",
-  "minSupportedVersionCode": 1005,
+  "latestVersionCode": 1006,
+  "latestVersionName": "0.3.7",
+  "minSupportedVersionCode": 1006,
   "forceUpdate": true,
-  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.6_signed.apk",
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.7_signed.apk",
   "apkMirrors": [
-    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.6_signed.apk",
-    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.6/IQ.Vodu_0.3.6_signed.apk"
+    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.7_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.7/IQ.Vodu_0.3.7_signed.apk"
   ],
-  "apkSha256": "3c7652c409307fcfae6d01bbc79a70bef038b28275c6c9b7eff4dc03493536cf",
-  "apkSizeBytes": 59622892,
+  "apkSha256": "9680a3aabc5cd043282af241e46ed586c904f286407a856550f13cedfc602414",
+  "apkSizeBytes": 59594220,
   "telegramUrl": "https://t.me/Ti62k",
   "changelog_ar": [
-    "واجهة مشغل جديدة للأفلام والمسلسلات مع أزرار تقديم وتأخير 10 ثوانٍ وشريط تقدم كامل",
-    "تسجيل دخول تلقائي بزر واحد",
-    "نافذة جديدة عند انقطاع الإنترنت مع زر إعادة المحاولة",
-    "ملخص الفيلم أصبح قابلاً للتمرير بدون نافذة منبثقة",
-    "إمكانية تغيير اللغة بين العربية والإنجليزية من الإعدادات",
-    "إصلاح تداخل أقسام الإعدادات"
+    "الضغط أثناء التشغيل بملء الشاشة يفتح شريط التحكم الحديث فقط، وتُفتح الخيارات عبر زر خيارات فقط",
+    "إزالة أيقونة الإيقاف/التشغيل الدائرية في وسط الشاشة عند إيقاف الأفلام والمسلسلات مؤقتاً",
+    "إلغاء الوميض السريع لأيقونات قسم المزيد القديمة وحذف أصولها السابقة",
+    "إصلاح عزل هوية جهاز التلفاز (COMO SU7) وحل مشكلة تكرار الحساب المنتهي عند التشغيل الأول"
   ],
   "changelog_en": [
-    "Redesigned movie & series player with -10s/+10s controls and full-width progress bar",
-    "One-button automatic sign in",
-    "New offline dialog with Retry",
-    "Scrollable inline synopsis, no popup",
-    "Arabic / English language switcher in Settings",
-    "Fixed overlapping Settings panels"
+    "Fullscreen VOD tap now opens only the modern player HUD; Options opens only via the Options button",
+    "Removed the persistent center pause/play overlay icon when pausing movies and series",
+    "Eliminated the brief flash of legacy More menu tiles and removed old tile assets",
+    "Fixed TV Box (COMO SU7) hardware identity isolation and expired-account loop on first launch"
   ]
 }

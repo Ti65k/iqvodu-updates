@@ -1,26 +1,28 @@
 {
-  "latestVersionCode": 1006,
-  "latestVersionName": "0.3.7",
-  "minSupportedVersionCode": 1006,
+  "latestVersionCode": 1007,
+  "latestVersionName": "0.3.8",
+  "minSupportedVersionCode": 1007,
   "forceUpdate": true,
-  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.7_signed.apk",
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.8_signed.apk",
   "apkMirrors": [
-    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.7_signed.apk",
-    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.7/IQ.Vodu_0.3.7_signed.apk"
+    "https://iqvodu-edge.iqvodu.workers.dev/download/IQ.Vodu_0.3.8_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/v0.3.8/IQ.Vodu_0.3.8_signed.apk"
   ],
-  "apkSha256": "9680a3aabc5cd043282af241e46ed586c904f286407a856550f13cedfc602414",
-  "apkSizeBytes": 59594220,
+  "apkSha256": "88a6f25b4395eb8b6fdcc1617ea658370bfbbd949f3cee7d95c7021cb2f6c0ae",
+  "apkSizeBytes": 59655988,
   "telegramUrl": "https://t.me/Ti62k",
   "changelog_ar": [
-    "الضغط أثناء التشغيل بملء الشاشة يفتح شريط التحكم الحديث فقط، وتُفتح الخيارات عبر زر خيارات فقط",
-    "إزالة أيقونة الإيقاف/التشغيل الدائرية في وسط الشاشة عند إيقاف الأفلام والمسلسلات مؤقتاً",
-    "إلغاء الوميض السريع لأيقونات قسم المزيد القديمة وحذف أصولها السابقة",
-    "إصلاح عزل هوية جهاز التلفاز (COMO SU7) وحل مشكلة تكرار الحساب المنتهي عند التشغيل الأول"
+    "تحسين التنزيلات: استئناف مستقر وإخفاء شريط 100% بعد الاكتمال ومشغل أوفلاين موحّد",
+    "إضافة التقديم والترجيع بالضغط المزدوج (+10 / -10) بمؤشر شفاف بسيط وإغلاق قائمة الخيارات بالضغط خارجها",
+    "تصميم حديث لقائمة خيارات القناة (المفضلة / القفل) بالوضعين الفاتح والداكن",
+    "فتح فوري لقسم الأطفال ومزامنة أيقونة المظهر وتبديل سلس للغة بدون وميض القنوات",
+    "إصلاح حجم أيقونة السجل وترتيب حلقات المسلسلات وإيقاف التطبيق نظيفاً بدون إشعارات عالقة"
   ],
   "changelog_en": [
-    "Fullscreen VOD tap now opens only the modern player HUD; Options opens only via the Options button",
-    "Removed the persistent center pause/play overlay icon when pausing movies and series",
-    "Eliminated the brief flash of legacy More menu tiles and removed old tile assets",
-    "Fixed TV Box (COMO SU7) hardware identity isolation and expired-account loop on first launch"
+    "Downloads overhaul: reliable resume, hide 100% bar on completed items, and unified dark-glass Offline player",
+    "Added double-tap ±10s seek with minimal transparent +10/-10 indicator and tap-outside dismiss for Options",
+    "Redesigned Live TV channel options dialog (Favorite / Lock) in Light and Dark modes",
+    "Instant Kids tab loading, synced theme icon, and smooth in-place language switch without Live TV flash",
+    "Fixed History sidebar icon sizing, ascending episode ordering, and clean background/exit lifecycle with zero sticky notifications"
   ]
 }

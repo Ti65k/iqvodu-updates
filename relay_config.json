@@ -1,7 +1,7 @@
 {
-  "version": 2,
+  "version": 3,
   "ttl_seconds": 900,
-  "timeout_ms": 4500,
+  "timeout_ms": 5500,
   "triggers": [456, 479, 400],
   "endpoints": [
     {
@@ -13,9 +13,11 @@
       "enabled": true
     },
     {
-      "type": "http",
-      "host": "45.135.95.185",
-      "port": 3128,
+      "type": "relay",
+      "url": "https://iqvodu-edge.iqvodu.workers.dev/relay/register",
+      "target_header": "X-Target-Url",
+      "auth_header": "X-Relay-Key",
+      "auth_value": "",
       "enabled": true
     },
     {
@@ -25,33 +27,9 @@
       "enabled": true
     },
     {
-      "type": "http",
-      "host": "103.176.96.163",
-      "port": 8082,
-      "enabled": true
-    },
-    {
-      "type": "http",
-      "host": "114.253.67.30",
-      "port": 8888,
-      "enabled": true
-    },
-    {
       "type": "socks",
       "host": "192.252.208.70",
       "port": 14282,
-      "enabled": true
-    },
-    {
-      "type": "socks",
-      "host": "184.178.172.13",
-      "port": 15311,
-      "enabled": true
-    },
-    {
-      "type": "socks",
-      "host": "184.178.172.26",
-      "port": 4145,
       "enabled": true
     }
   ]

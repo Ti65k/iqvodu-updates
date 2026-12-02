@@ -14,32 +14,26 @@
     },
     {
       "type": "http",
-      "host": "20.98.234.24",
-      "port": 8080,
-      "enabled": true
-    },
-    {
-      "type": "http",
-      "host": "103.237.102.191",
-      "port": 11111,
-      "enabled": true
-    },
-    {
-      "type": "http",
       "host": "45.135.95.185",
       "port": 3128,
       "enabled": true
     },
     {
       "type": "http",
-      "host": "4.144.146.21",
-      "port": 80,
+      "host": "123.121.113.161",
+      "port": 8888,
       "enabled": true
     },
     {
       "type": "http",
-      "host": "144.24.72.155",
-      "port": 20202,
+      "host": "103.176.96.163",
+      "port": 8082,
+      "enabled": true
+    },
+    {
+      "type": "http",
+      "host": "114.253.67.30",
+      "port": 8888,
       "enabled": true
     },
     {

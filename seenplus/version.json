@@ -1,0 +1,24 @@
+{
+  "latestVersionCode": 1,
+  "latestVersionName": "0.1.0",
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/SEENPlus_0.1.0_signed.apk",
+  "apkMirrors": [
+    "https://iqvodu-edge.iqvodu.workers.dev/download/SEENPlus_0.1.0_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/seenplus-v0.1.0/SEENPlus_0.1.0_signed.apk"
+  ],
+  "apkSha256": "",
+  "apkSizeBytes": 0,
+  "telegramUrl": "https://t.me/Ti62k",
+  "changelog_ar": [
+    "الإطلاق الأول الرسمي لتطبيق SEEN+ v0.1.0 بهوية وتطبيق مستقل بالكامل",
+    "محرك C++20 فوري وتوافق كامل مع محتوى الأفلام والمسلسلات والأنمي والكرتون والمانجا والقنوات المباشرة",
+    "نظام تخطي وتسجيل فوري بدون VPN عبر سحابة Cloudflare ومشغل ترجمة ذكي عربي وإنجليزي"
+  ],
+  "changelog_en": [
+    "Official initial release of standalone SEEN+ v0.1.0 with independent package and OTA channel",
+    "Zero-copy C++20 catalog engine with complete Movies, Series, Anime, Cartoons, Manga, and Live TV parity",
+    "Unified no-VPN Cloudflare registration relay and clean Arabic/English-only subtitle engine"
+  ]
+}

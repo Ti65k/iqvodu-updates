@@ -1,28 +1,28 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "0.5.5",
+  "latestVersionCode": 6,
+  "latestVersionName": "0.5.6",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/SEEN_0.5.5_signed.apk",
+  "apkUrl": "https://iqvodu-edge.iqvodu.workers.dev/download/SEEN_0.5.6_signed.apk",
   "apkMirrors": [
-    "https://iqvodu-edge.iqvodu.workers.dev/download/SEEN_0.5.5_signed.apk",
-    "https://github.com/Ti65k/iqvodu-updates/releases/download/seenplus-v0.5.5/SEEN_0.5.5_signed.apk"
+    "https://iqvodu-edge.iqvodu.workers.dev/download/SEEN_0.5.6_signed.apk",
+    "https://github.com/Ti65k/iqvodu-updates/releases/download/seenplus-v0.5.6/SEEN_0.5.6_signed.apk"
   ],
-  "apkSha256": "e65973f54857470a0d074c7a3a95d3009dcfa10a03232bef488dc4b93cd85749",
-  "apkSizeBytes": 16495985,
+  "apkSha256": "d1494605fb237749acf1d8ba098bb61156cd488184813e647460380436c184fb",
+  "apkSizeBytes": 16787808,
   "telegramUrl": "https://t.me/Ti62k",
   "changelog_ar": [
-    "الهوية الجديدة الكاملة لتطبيق SEEN بتصميم أوبسيديان حديث وسرعة فائقة",
-    "تسجيل الدخول بحساب Google والمزامنة السحابية للمفضلات والقوائم وسجل المشاهدة والحلقات والقنوات عبر جميع أجهزتك",
-    "إضافة التقييمات والتعليقات وبلاغات المشاكل مباشرة داخل صفحات الأعمال",
-    "تحسينات شاملة للتشغيل الفوري بدون VPN، اختيار دقة البث المباشر والفيديو (Auto / 4K / 1080p / 720p / 480p / 360p)، وتجربة المباريات والرياضة المباشرة",
-    "تحسينات عزل المدبلج العربي وعرض الأعمال القادمة قريباً بدقة أعلى وتقييمات IMDb الأصلية"
+    "تفعيل مكتبة NetMirror العالمية رسمياً للجميع مع دمج موحّد للأفلام والمسلسلات والأعمال الهندية وبرامج التلفاز",
+    "تطبيق سياسة الترجمة العربية الأصلية الموثّقة فقط (native_only) لإخفاء الأعمال غير المترجمة وضمان دقة الترجمة العربية",
+    "إلغاء الجلب التلقائي للترجمة الأونلاين على روابط Vodu (المترجمة مدمجاً) مع إمكانية التحكم الكامل من لوحة التحكم",
+    "تحسينات في اختيار الخوادم التلقائي للأعمال العربية والأنمي وإصلاح ثبات روابط Pixeldrain ومواسم المسلسلات المدمجة",
+    "تحديث محرك SEEN Native v11 وترقية مفتاح التحقق الأمني v6 لأداء أسرع وموثوقية أعلى"
   ],
   "changelog_en": [
-    "Official SEEN release with refined Obsidian UI and ultra-fast native catalog engine",
-    "Google Sign-In and Cloud Library Sync for Favorites, Watchlists, Watch History, Episodes, and Live Channels across devices",
-    "Built-in community Ratings, Comments, and Issue Reporting directly on title pages",
-    "Improved no-VPN playback reliability, explicit quality selector (Auto / 4K / 1080p / 720p / 480p / 360p), and upgraded Live Sports & Matches",
-    "Refined Arabic-Dub isolation, Coming-Soon organization, and authentic IMDb/MAL ratings & premiere years"
+    "Global launch of NetMirror TV unified catalog for all users across Movies, Series, Indian Cinema, and TV Shows",
+    "Strict verified native-only Arabic subtitle filtering (native_only) so only Arabic-subtitled titles surface with clean native tracks",
+    "Disabled automatic online subtitle fallback on Vodu hardsubbed streams by default, controllable live from SEEN Control Center",
+    "Improved Smart Auto Arabic server routing, merged multi-season reconciliation, and Pixeldrain stream extraction reliability",
+    "SEENBIN1 v11 native engine optimizations and v6 per-release bootstrap HMAC security key"
   ]
 }
